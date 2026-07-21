@@ -27,20 +27,26 @@ def add_book():
         
 
 
+
 def search_book():
-    book_id = int(input("enter your book id for search your book :"))
+    search = int(input("enter your book id :"))
     found = False
     for i in books:
-        print(f"ID : {i['book_id']}")
-        print(f"Name : {i['name']}")
-        print(f"Author : {i['author']}")
-        print(f"Status : {i['status']}")
-        print("========================")
-        found = True
-        break
+        if i["book_id"] == search:
+            print(f"ID : {i["book_id"]}")
+            print(f"Name : {i["name"]}")
+            print(f"Author: {i["author"]}")
+            print(f"Status : {i["status"]}")
+            print("======================")
+            found = True
+            break
     if found == False:
         print("book not found")
-            
+
+
+
+
+
  
 
 
